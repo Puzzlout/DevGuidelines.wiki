@@ -1,3 +1,4 @@
+### Twig introduction ###
 Symfony uses Twig template engine. One of the most important Twig features is template inheritance, which let's us to **extend** base templates and **decorate** them, just like with OOP.
 Let's check default templates. Go in /app/Resource/views/default/base.html.twig, those views are default views for the whole App.
 When we create view for our, let's say, ProductController:IndexAction, we put it in /src/AppBundle/Resource/views/, best thing to do would be to store templates in separate subdirectories under views directory, so for example all stuff product related should be /src/AppBundle/Resource/views/product/index.html.twig.
@@ -13,6 +14,7 @@ Just like with OOP, sometimes when we override method from the class we are exte
 Let's take for example inclusion of js files. Base class has the block 'javascripts'. We can then include in our 'base.html.twig' some js files, like jquery or whatever we want, since we want it on every page. But we want to include more js files on specific page and we don't want to include it on all pages, for example gmaps.js. We just type `{% block javascripts %} {{ parent() }} <script src='gmaps.js'></script> {% endblock %}` *Note that we should use asset helper for linking assets, take a look on the end of the message to read about it
 Look at the `{{ var }}` as echo in php, and `parent()` will call parent block with the same name.
 
+### Template inclusion ##
 We can also include files which is something we need if we are talking partial views.
 If we want to include template file and pass some variables to it, we can use include tag.
 Open up 'product/index.html.twig'. In some block we can include any template we want.
@@ -44,3 +46,8 @@ Linking assets should be done like this ```<img src="{{ asset('imagesdir/pic.png
 
 Templates are compiled in classes and cached like that, so don't worry about it. In dev mode they are recompiled when they are changed but in production cache should be cleared so they can be recompiled and cached again. So everything will run smoothly.
 For more info on tags http://twig.sensiolabs.org/doc/tags/index.html
+
+### References ###
+*    <http://twig.sensiolabs.org/doc/tags/index.html> - Twig tags
+*    <http://twig.sensiolabs.org/doc/filters/index.html> - Twig filters
+*    <http://symfony.com/doc/current/book/templating.html> - Creating and using templates in Symfony
