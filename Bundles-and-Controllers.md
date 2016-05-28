@@ -14,3 +14,12 @@ That's it, new controller will be created in Controller directory with proper na
 Now you can see how controller looks like in Controller directory in our Puzzlout/FooBundle/Controller directory.
 It extends base Controller class and it's named like NameController. Actions are named like NameAction.
 If you want to specify routes there like we should we use `@Route("/path")` annotation before each action, you can see one in DefaultController in our AppBundle.
+
+
+### References ###
+*    <http://symfony.com/doc/current/book/controller.html> - Symfony Controller
+*    <http://symfony.com/doc/current/best_practices/controllers.html> - Controllers best practices
+*    <http://symfony.com/doc/current/bundles/SensioFrameworkExtraBundle/annotations/routing.html> - Controller annotation routing
+*    <http://symfony.com/doc/current/cookbook/bundles/best_practices.html> - Bundles structure and best practices
+*    <http://symfony.com/doc/current/bundles/SensioGeneratorBundle/commands/generate_bundle.html> - Bundle generation
+*    <http://symfony.com/doc/current/bundles/SensioGeneratorBundle/commands/generate_controller.html> - Controller generation
