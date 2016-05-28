@@ -6,4 +6,9 @@ After that you are ready to generate entities for doctrine, run `php bin/console
 To persist them in DB, run `php bin/console doctrine:schema:update --force` (force param will persist it in db, without it you'll get sql dump to double check before persisting if im not mistaken).
 You can also create them manually by creating Name.php file in Entity directory, take care of namespace and include Doctrine\ORM\Mapping as ORM; if you want to use annotations (check those automatically generated).
 For relations see http://doctrine-orm.readthedocs.io/projects/doctrine-orm/en/latest/reference/association-mapping.html
-You can add manually new fields to existing entities, if you do you can always run `php bin/console doctrine:generate:entities AppBundle/Product` to update AppBundle/Product entity or `php bin/console doctrine:generate entities AppBundle` to update all entities inside AppBundle. When you update them don't worry if there are no changes on some of them they will stay the same, only new getters/setters will be created so no worries. Don't forget to run `php bin/console doctrine:schema:update --force` after each entity update so you persist those changes in files in the DB.  
+You can add manually new fields to existing entities, if you do you can always run `php bin/console doctrine:generate:entities AppBundle/Product` to update AppBundle/Product entity or `php bin/console doctrine:generate entities AppBundle` to update all entities inside AppBundle. When you update them don't worry if there are no changes on some of them they will stay the same, only new getters/setters will be created so no worries. Don't forget to run `php bin/console doctrine:schema:update --force` after each entity update so you persist those changes in files in the DB.
+
+### References ###
+*    <http://symfony.com/doc/current/book/doctrine.html> - Symfony and Doctrine
+*    <http://doctrine-orm.readthedocs.io/projects/doctrine-orm/en/latest/reference/association-mapping.html> - Doctrine relation documentation
+*    <http://doctrine-orm.readthedocs.io/projects/doctrine-orm/en/latest/reference/annotations-reference.html> - Doctrine annotation reference
