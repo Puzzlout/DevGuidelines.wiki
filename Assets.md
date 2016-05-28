@@ -10,3 +10,7 @@ public
   /js
   /images
 ```
+### References ###
+<http://symfony.com/doc/current/best_practices/web-assets.html> - Web assets
+<http://symfony.com/doc/current/cookbook/assetic/asset_management.html> - Assetic bundle
+<http://symfony.com/doc/current/components/asset/introduction.html> - Asset component
